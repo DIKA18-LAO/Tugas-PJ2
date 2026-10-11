@@ -1,0 +1,4 @@
+mode,bobot_awal,yang_dilatih,learning_rate,akurasi_val_terbaik,waktu_pelatihan,epoch_ge_90
+feature,ImageNet,fc saja,1e-3,86.67%,57.3s,-
+partial,ImageNet,layer4 + fc,1e-4 / 1e-3,95.56%,67.1s,4
+scratch,Acak,semua,1e-3,80.00%,116.1s,-

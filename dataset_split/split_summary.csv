@@ -1,0 +1,4 @@
+kelas,train,val,total,val_percent
+botol_plastik,45,15,60,25.0%
+kaleng,45,15,60,25.0%
+kertas,45,15,60,25.0%
